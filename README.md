@@ -1,6 +1,6 @@
 # Mohammad Ali Azimi — Civil Engineering Portfolio
 
-Professional portfolio website for Mohammad Ali Azimi, a Civil Engineering graduate based in Windsor, Ontario.
+Professional portfolio website for Mohammad Ali Azimi, a second-year MEng student in Civil Engineering at the University of Windsor with expected graduation in Winter 2027.
 
 ## Live website
 
