@@ -4,7 +4,7 @@ Professional portfolio website for Mohammad Ali Azimi, a Civil Engineering gradu
 
 ## Live website
 
-[darkbluealii.github.io](https://darkbluealii.github.io)
+[View the live portfolio](https://maliazimi1990.github.io/MohammadAli_Azimi.github.io/)
 
 ## Focus
 
